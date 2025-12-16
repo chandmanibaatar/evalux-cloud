@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "evalux-cloud",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "6c4e21f7-4117-40de-83bc-1977a0f007cd",
+			"database_name": "evalux_cloud_db"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
